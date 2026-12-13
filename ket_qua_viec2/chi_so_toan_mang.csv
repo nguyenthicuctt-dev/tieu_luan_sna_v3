@@ -1,0 +1,28 @@
+﻿chi_so,gia_tri,y_nghia
+So_nut,6728.0,Số tài khoản có tham gia trả lời hoặc được trả lời
+So_canh,7127.0,Số cặp A → B khác nhau
+Tong_trong_so,8122.0,Tổng số lượt trả lời
+Density,0.00015747055143814118,Mật độ: số cạnh thực tế / số cạnh tối đa có thể
+Bac_trung_binh,2.1186087990487517,Trung bình số người mỗi tài khoản có tương tác (vào + ra)
+In_degree_trung_binh,1.0593043995243758,= out-degree trung bình = số cạnh / số nút
+Bac_lon_nhat,466.0,Tài khoản có nhiều kết nối nhất
+Reciprocity,0.0561245966044619,Tỉ lệ cạnh có chiều ngược lại (A → B và B → A)
+So_cap_tra_loi_qua_lai,200.0,Số cặp tài khoản trả lời qua lại hai chiều
+Clustering_trung_binh,0.026476819365925146,Hệ số phân cụm trung bình (vô hướng)
+Transitivity,0.003095411507647487,Tỉ lệ bộ ba khép kín trên toàn mạng
+So_thanh_phan_lien_thong_yeu,641.0,Số nhóm tách rời nhau
+Thanh_phan_lon_nhat_so_nut,5006.0,Số nút trong nhóm lớn nhất
+Thanh_phan_lon_nhat_ti_le,0.7440546967895363,Tỉ lệ nút thuộc nhóm lớn nhất
+So_thanh_phan_lien_thong_manh,6512.0,Số nhóm mà trong đó ai cũng tới được ai theo chiều mũi tên
+SCC_lon_nhat_so_nut,21.0,Số nút trong thành phần liên thông mạnh lớn nhất
+Duong_di_trung_binh_LCC,7.547022933119617,"Số bước trung bình giữa hai tài khoản (nhóm lớn nhất, vô hướng)"
+Duong_kinh_LCC,25.0,Khoảng cách xa nhất giữa hai tài khoản (nhóm lớn nhất)
+Assortativity_bac,-0.10141133962866646,Âm: tài khoản nhiều kết nối hay nối với tài khoản ít kết nối
+Gini_in_degree,0.859387760566865,"Mức tập trung của việc được trả lời (0 = đều, 1 = tập trung)"
+Gini_out_degree,0.43295961564995333,Mức tập trung của việc đi trả lời
+Ti_le_canh_dinh_toi_top1pct,0.42472288480426545,Tỉ lệ cạnh có dính tới 1% tài khoản nhiều kết nối nhất
+Ti_le_nut_bac_1,0.7150713436385255,Tỉ lệ tài khoản chỉ có đúng 1 kết nối
+Power_law_alpha,2.3878417968749988,Số mũ luật lũy thừa của phân phối bậc
+Power_law_xmin,1.0,Bậc nhỏ nhất áp dụng luật lũy thừa
+So_sanh_powerlaw_vs_lognormal_R,3.302882171778209,R > 0: power law phù hợp hơn; R < 0: lognormal phù hợp hơn
+So_sanh_p_value,0.19696671180820313,"p < 0,05 thì kết luận so sánh mới có ý nghĩa"

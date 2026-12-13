@@ -1,0 +1,7 @@
+﻿buoc,mo_ta,con_lai,tra_loi,so_tai_khoan,so_video,bi_loai
+0,Dữ liệu thô thu thập được,40789,8641,31590,11,0
+1,Loại bình luận trùng mã comment_id,40647,8502,31590,11,142
+2,Loại bình luận thiếu mã tài khoản tác giả,40647,8502,31590,11,0
+3,Loại bình luận không thuộc danh sách video,40647,8502,31590,11,0
+4,"Chuẩn hóa văn bản (Unicode NFC, khoảng trắng), loại bình luận rỗng",40640,8500,31585,11,7
+5,Loại spam (1 tài khoản đăng cùng nội dung >= 5 lần),40528,8402,31584,11,112
