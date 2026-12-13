@@ -1,0 +1,14 @@
+# Python cache & moi truong ao
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Bang doi chieu ma an danh (chi giu rieng, khong cong bo len GitHub)
+du_lieu/bang_ma_tai_khoan.csv
+du_lieu/bang_ma_tai_khoan.xlsx
+
+# Tep he thong
+.DS_Store
+Thumbs.db

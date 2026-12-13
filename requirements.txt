@@ -1,0 +1,16 @@
+# Thu vien chinh cho ung dung Streamlit (Viec 5) va xu ly du lieu
+pandas>=2.0
+numpy>=1.24
+networkx>=3.1
+scipy>=1.11
+plotly>=5.18
+streamlit>=1.32
+
+# Thu vien cho phan tich, cong dong va truc quan hoa (Viec 1 - Viec 4)
+requests>=2.31
+matplotlib>=3.8
+scikit-learn>=1.3
+powerlaw>=1.5
+infomap>=2.7
+igraph>=0.11
+pyvis>=0.3.2
